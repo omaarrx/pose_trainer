@@ -1,0 +1,5 @@
+flask
+reportlab
+matplotlib
+pandas
+opencv-python-headless

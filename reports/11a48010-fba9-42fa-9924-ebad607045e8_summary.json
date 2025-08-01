@@ -1,0 +1,16 @@
+{
+  "squats": {
+    "total_reps": 10,
+    "good_form_reps": 8,
+    "common_issues": [
+      "DEPTH_ISSUE"
+    ]
+  },
+  "pushups": {
+    "total_reps": 7,
+    "good_form_reps": 6,
+    "common_issues": [
+      "BODY_ALIGNMENT"
+    ]
+  }
+}
